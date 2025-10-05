@@ -1,0 +1,117 @@
+.voice-assistant-container {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 150px); /* Adjust based on your header/footer */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.visualizer-container {
+  height: 80px; /* Fixed height for the visualizer */
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.control-section {
+  flex-grow: 1; /* Takes remaining space */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.lk-voice-assistant-control-bar {
+  margin-bottom: 20px; /* Space below the control bar */
+}
+
+.conversation {
+  width: 100%;
+  max-width: 600px; /* Limit width for readability */
+  height: 300px; /* Or adjust as needed */
+  overflow-y: auto; /* Enable scrolling */
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 15px; /* Adjust spacing */
+  background-color: #f9f9f9;
+  border-radius: 4px;
+}
+
+.message {
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.message-agent {
+  color: #0056b3; /* Blue for agent */
+}
+
+.message-user {
+  color: #28a745; /* Green for user */
+}
+
+.message-text {
+  margin-left: 5px;
+}
+
+.leave-button {
+  padding: 8px 15px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.leave-button:hover {
+  background-color: #c82333;
+}
+
+/* Styles for Chat Input Area */
+.chat-form {
+  display: flex;
+  width: 100%;
+  max-width: 600px; /* Match conversation width */
+  margin-bottom: 20px;
+}
+
+.chat-input {
+  flex-grow: 1;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px 0 0 4px; /* Rounded left corners */
+  margin-right: -1px; /* Overlap borders */
+}
+
+.chat-input:focus {
+  outline: none;
+  border-color: #80bdff;
+  box-shadow: 0 0 0 0.2rem rgba(0,123,255,.25);
+}
+
+.chat-send-button {
+  padding: 8px 15px;
+  background-color: #007bff;
+  color: white;
+  border: 1px solid #007bff;
+  border-radius: 0 4px 4px 0; /* Rounded right corners */
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.chat-send-button:hover {
+  background-color: #0056b3;
+}
+
+.chat-send-button:disabled {
+  background-color: #6c757d;
+  border-color: #6c757d;
+  cursor: not-allowed;
+}
+
+/* Style for chat messages (can be added to .message-chat if needed) */
+.message-chat strong {
+  /* Optional: Different color/style for chat sender */
+  /* color: #6f42c1; */ 
+} 
