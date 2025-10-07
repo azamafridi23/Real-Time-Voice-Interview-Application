@@ -2,6 +2,10 @@
 
 A real-time voice interview application built with LiveKit, React, and FastAPI. This application provides an interactive voice-based interview experience with AI agents.
 
+## Demo of a similar AI Agent
+
+[![Watch demo on LinkedIn](thumbnail.png)](https://www.linkedin.com/posts/azam-afridi_ai-voiceai-tts-activity-7333879449664303105-soos?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD_aa4oBH3IbMkbYTjtfVZOhTDZkoF9x_00)
+
 ## Features
 
 - Real-time voice communication using LiveKit
